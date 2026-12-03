@@ -35,6 +35,14 @@
   {
    "key": "count-ball",
    "at": "2026-12-02T07:12:14+00:00"
+  },
+  {
+   "key": "count-car",
+   "at": "2026-12-03T11:41:58+00:00"
+  },
+  {
+   "key": "count-heart",
+   "at": "2026-12-03T11:42:10+00:00"
   }
  ],
  "kids": [
@@ -157,6 +165,16 @@
    "key": "count-ball-6",
    "at": "2026-12-02T07:12:14+00:00",
    "title": "Let's Count 6 Balls! \u26bd Counting for Toddlers"
+  },
+  {
+   "key": "count-car-6",
+   "at": "2026-12-03T11:41:58+00:00",
+   "title": "Let's Count 6 Cars! \ud83d\ude97 Counting for Toddlers"
+  },
+  {
+   "key": "count-heart-7",
+   "at": "2026-12-03T11:42:10+00:00",
+   "title": "Let's Count 7 Hearts! \ud83d\udc96 Counting for Toddlers"
   }
  ],
  "holiday": [
@@ -275,6 +293,11 @@
    "key": "cozy-cabin-60min-1",
    "at": "2026-12-02T07:14:54+00:00",
    "title": "Soothing Christmas Cabin by the Lake \u2744 Christmas Piano & Crackling Fire & Snowfall | 1 Hour"
+  },
+  {
+   "key": "cozy-cabin-60min-1",
+   "at": "2026-12-03T11:45:06+00:00",
+   "title": "Peaceful Christmas Cabin by the Lake \u2744 Instrumental Christmas Music & Crackling Fire & Snowfall | 1 Hour"
   }
  ]
 }
