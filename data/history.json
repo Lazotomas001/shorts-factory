@@ -51,6 +51,14 @@
   {
    "key": "count-apple",
    "at": "2026-12-04T18:04:47+00:00"
+  },
+  {
+   "key": "count-tree",
+   "at": "2026-12-06T17:32:14+00:00"
+  },
+  {
+   "key": "count-umbrella",
+   "at": "2026-12-06T17:32:31+00:00"
   }
  ],
  "kids": [
@@ -203,6 +211,16 @@
    "key": "shadow-tree-house-apple-star",
    "at": "2026-12-05T18:05:33+00:00",
    "title": "Guess the Shadow! \ud83d\udd0d Fun Guessing Game for Kids | Trees, Houses, Apples, Stars"
+  },
+  {
+   "key": "count-tree-5",
+   "at": "2026-12-06T17:32:14+00:00",
+   "title": "Let's Count 5 Trees! \ud83c\udf33 Counting for Toddlers"
+  },
+  {
+   "key": "count-umbrella-5",
+   "at": "2026-12-06T17:32:31+00:00",
+   "title": "Let's Count 5 Umbrellas! \u2602\ufe0f Counting for Toddlers"
   }
  ],
  "holiday": [
@@ -336,6 +354,11 @@
    "key": "cozy-cabin-60min-1",
    "at": "2026-12-05T18:08:20+00:00",
    "title": "Peaceful Christmas Cabin by the Lake \u2744 Instrumental Christmas Music & Crackling Fire & Snowfall | 1 Hour"
+  },
+  {
+   "key": "cozy-fireplace-60min-1",
+   "at": "2026-12-06T17:35:27+00:00",
+   "title": "Cozy Christmas by the Fireplace \u2744 Christmas Piano & Crackling Fireplace | 1 Hour"
   }
  ]
 }
