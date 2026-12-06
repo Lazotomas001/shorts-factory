@@ -12,8 +12,8 @@ class Timeline:
         self.sfx = []           # (start, audio, gain)
         self.segments = []      # dicts with start/end/kind/data
 
-    def say(self, text, kind="say", gap=0.35, **data):
-        clip = tts.speak(text, self.voice, self.rate, self.pitch)
+    def say(self, text, kind="say", gap=0.35, voice=None, rate=None, pitch=None, **data):
+        clip = tts.speak(text, voice or self.voice, rate or self.rate, pitch or self.pitch)
         seg = {"start": self.t, "end": self.t + len(clip) / audio.SR, "kind": kind, "text": text, **data}
         self.voice_clips.append((self.t, clip))
         self.segments.append(seg)

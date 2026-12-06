@@ -232,3 +232,59 @@ def cheerful_loop(seconds, rng, key=None, bpm=None, inst=None):
     fade = int(0.8 * SR)
     out[-fade:] *= np.linspace(1, 0, fade)
     return normalize(out, 0.5)
+
+
+# ---------------------------------------------------------------- cartoon sound effects
+def _sweep(f0, f1, dur, shape="sin"):
+    t = _t(dur)
+    f = f0 * (f1 / f0) ** (t / dur)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    return np.sin(ph) if shape == "sin" else np.sign(np.sin(ph)) * 0.4
+
+
+def boing(rng=None):
+    t = _t(0.45)
+    f = 180 + 120 * np.sin(2 * np.pi * 9 * t) * np.exp(-t * 4) + 140 * np.exp(-t * 6)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(len(t), 0.002, 0.25, 0.05)
+
+
+def slide_whistle(up=True, dur=0.5):
+    f0, f1 = (500, 1600) if up else (1600, 450)
+    t = _t(dur)
+    vib = 1 + 0.02 * np.sin(2 * np.pi * 6 * t)
+    f = f0 * (f1 / f0) ** (t / dur) * vib
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * _env(len(t), 0.03, 99, 0.08) * 0.8
+
+
+def bonk():
+    t = _t(0.25)
+    s = np.sin(2 * np.pi * np.cumsum(220 * np.exp(-t * 8) + 90) / SR) * np.exp(-t * 18)
+    return s + 0.3 * np.random.default_rng(3).standard_normal(len(t)) * np.exp(-t * 60)
+
+
+def rustle(rng, dur=0.8):
+    n = int(dur * SR)
+    x = rng.standard_normal(n)
+    x = np.diff(x, prepend=0) * 0.5
+    env = np.abs(np.sin(np.linspace(0, np.pi * 6, n))) * np.sin(np.linspace(0, np.pi, n))
+    return x * env * 0.8
+
+
+def munch(rng):
+    out = np.zeros(int(0.9 * SR))
+    for i in range(3):
+        n = int(0.12 * SR)
+        x = rng.standard_normal(n) * np.exp(-np.arange(n) / SR * 35)
+        x = np.convolve(x, np.ones(8) / 8, mode="same")
+        st = int(i * 0.28 * SR)
+        out[st:st + n] += x * 1.5
+    return out
+
+
+def twinkle():
+    out = np.zeros(int(0.9 * SR))
+    for i, m in enumerate([84, 88, 91, 96, 91]):
+        s = celesta(hz(m), 0.12)
+        st = int(i * 0.08 * SR)
+        out[st:st + len(s)] += s[: len(out) - st] * 0.6
+    return out

@@ -8,7 +8,7 @@ It makes **original** vertical Shorts for several channels every day and runs fr
 
 | Channel | What it makes | Status |
 |---|---|---|
-| `kids` | Original cartoon characters (Bubbo, Pip, Mimi, Tuko, Zuzu) teaching **counting**, **colors** and **guess-the-shadow**, with narration, sound effects and a backing track | on |
+| `kids` | Original cartoon characters (Bubbo, Pip, Mimi, Tuko, Zuzu) in **Jungle peekaboo** (animal sounds), **Copy Me** (nearly wordless physical comedy), **Farm snack-sharing** (animals + food + kindness), plus **counting**, **colors** and **guess-the-shadow**, with narration, sound effects and a backing track | on |
 | `holiday` | **Christmas sing-alongs**: public-domain carols (Jingle Bells, Deck the Halls, We Wish You a Merry Christmas, Silent Night) arranged from scratch, with bouncing-ball karaoke lyrics over an animated snowy scene. Runs only Nov 1 – Dec 26 | on |
 | `quiz` | 3-question trivia Shorts with timers and reveals (a well-performing faceless format) | off until you enable it |
 

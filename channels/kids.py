@@ -146,11 +146,49 @@ def build_shadow(tl, rng, char, obj_kinds):
 
 
 # ------------------------------------------------------------------ main
+# Format mix for the daily run. The story formats are modeled on the most-viewed kids Shorts
+# (animal reveals, wordless copy-me comedy, feeding/sharing with animals).
+FORMAT_WEIGHTS = {"jungle": 3, "copyme": 3, "sharing": 3, "counting": 1, "colors": 1, "shadow": 1}
+
+
+def pick_format(rng, ledger, channel="kids"):
+    """Weighted pick that avoids repeating yesterday's formats."""
+    alias = {"count": "counting", "share": "sharing"}
+    recent = [alias.get(k.split("-")[0], k.split("-")[0]) for k in ledger.recent(channel, 2)]
+    fmts = [f for f in FORMAT_WEIGHTS if f not in recent] or list(FORMAT_WEIGHTS)
+    w = [FORMAT_WEIGHTS[f] for f in fmts]
+    return str(rng.choice(fmts, p=[x / sum(w) for x in w]))
+
+
+def make_story(out_dir: Path, rng, ledger, channel, fmt, char):
+    from channels.kids_stories import BUILDERS
+    tl, frame, title, key, tags, blurb = BUILDERS[fmt](rng, ledger, channel, char, str(rng.choice(VOICES)))
+    music = audio.cheerful_loop(tl.duration, rng)
+    mix = tl.mix(music, music_gain=0.3)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    stem = f"kids-{key}"[:80]
+    wav = out_dir / f"{stem}.wav"
+    audio.write_wav(wav, mix)
+    mp4 = render_video(out_dir / f"{stem}.mp4", tl.duration, frame, wav)
+    wav.unlink()
+    sub = {"jungle": ":jungle", "sharing": ":share"}.get(fmt)
+    if sub:
+        ledger.add(channel + sub, key)
+    ledger.add(channel, key, title=title)
+    desc = (f"{title}\n\n{blurb} An original cartoon short for toddlers and preschoolers, "
+            f"starring {char} and friends.\n\n#shorts #kidscartoon #toddlers")
+    return {"file": str(mp4), "title": title[:100], "description": desc,
+            "tags": tags + ["kids", "preschool", "toddler", "cartoon", char],
+            "made_for_kids": True, "category_id": "27"}
+
+
 def make(out_dir: Path, rng, ledger, channel="kids", fmt=None):
     char = list(CHARACTERS)[int(rng.integers(0, len(CHARACTERS)))]
     cinfo = CHARACTERS[char]
+    fmt = fmt or pick_format(rng, ledger, channel)
+    if fmt in ("jungle", "copyme", "sharing"):
+        return make_story(out_dir, rng, ledger, channel, fmt, char)
     tl = Timeline(voice=str(rng.choice(VOICES)), rate="-8%", pitch="+0Hz")
-    fmt = fmt or str(rng.choice(["counting", "colors", "shadow"]))
     # pick a fresh topic via ledger
     if fmt == "counting":
         cand = [f"count-{o}" for o in OBJECTS]

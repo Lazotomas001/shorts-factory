@@ -160,7 +160,7 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
     d = sub.add_parser("daily"); d.add_argument("--channel"); d.set_defaults(fn=cmd_daily)
     m = sub.add_parser("make"); m.add_argument("--channel", required=True); m.add_argument("--count", type=int, default=1)
-    m.add_argument("--format", help="kids: counting|colors|shadow; holiday/holiday_long: song key, e.g. silent_night")
+    m.add_argument("--format", help="kids: jungle|copyme|sharing|counting|colors|shadow; holiday/holiday_long: song key, e.g. silent_night")
     m.add_argument("--seed", type=int); m.add_argument("--compilation", action="store_true")
     m.set_defaults(fn=cmd_make)
     t = sub.add_parser("trends"); t.add_argument("--channel", required=True); t.add_argument("--days", type=int, default=30)
