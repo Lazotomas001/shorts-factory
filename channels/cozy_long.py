@@ -312,10 +312,13 @@ def cozy_song(key):
     return s
 
 
-def build_playlist_audio(wav_path, minutes, rng, scene_ambience):
+def build_playlist_audio(wav_path, minutes, rng, scene_ambience, max_minutes=None):
+    """Fill ~`minutes` with whole songs. With `max_minutes`, never exceed that length: a song that would
+    overshoot is swapped for another one that fits, and the playlist ends when nothing fits."""
     keys = list(SONGS)
     order, chapters, t = [], [], 0.0
     target = minutes * 60
+    cap = max_minutes * 60 - 5 if max_minutes else None
     with wave.open(str(wav_path), "wb") as wf:
         wf.setnchannels(2)
         wf.setsampwidth(2)
@@ -327,22 +330,28 @@ def build_playlist_audio(wav_path, minutes, rng, scene_ambience):
             wf.writeframes(np.repeat(d16[:, None], 2, axis=1).tobytes())
 
         last = None
+        gap = 3.0
         while t < target - 30:
-            choices = [k for k in keys if k != last]
-            key = str(rng.choice(choices))
+            choices = [str(k) for k in rng.permutation([k for k in keys if k != last])]
+            mix = None
+            for key in choices:
+                lead = str(rng.choice(list(LEADS)))
+                song = cozy_song(key)
+                transpose = song.get("transpose", 0) + int(rng.integers(-2, 2))
+                arr = Arrangement(song, rng, lead, transpose)
+                m, dur = render_audio(arr, rng, lead, transpose, "hymn", inst_as_lead=True)
+                if cap is None or t + len(m) / audio.SR + gap <= cap:
+                    mix = m
+                    break
+            if mix is None:          # nothing fits under the cap any more
+                break
             last = key
-            lead = str(rng.choice(list(LEADS)))
-            song = cozy_song(key)
-            transpose = song.get("transpose", 0) + int(rng.integers(-2, 2))
-            arr = Arrangement(song, rng, lead, transpose)
-            mix, dur = render_audio(arr, rng, lead, transpose, "hymn", inst_as_lead=True)
             mix = mix.astype(np.float32) * 0.62
             amb = ambience(scene_ambience, len(mix) / audio.SR, rng)
             write(mix + amb[: len(mix)] * 0.07)
             chapters.append((t, SONGS[key]["title"], LEADS[lead]))
             order.append(key)
             t += len(mix) / audio.SR
-            gap = 3.0
             write(ambience(scene_ambience, gap, rng) * 0.07)
             t += gap
     return t, chapters
@@ -368,14 +377,14 @@ def thumbnail(scene, path, line1, line2):
 
 
 # ====================================================================== main
-def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, scene=None, **_):
+def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, max_minutes=None, scene=None, **_):
     scene = scene or _.get("song_key") or ledger.pick_fresh(channel + ":scene", list(SCENES), rng)
     sc = SCENES[scene](rng)
     out_dir.mkdir(parents=True, exist_ok=True)
     n = len(list(out_dir.glob("cozy-*.mp4")))
     stem = f"cozy-{scene}-{minutes}min-{n + 1}"
     wav = out_dir / f"{stem}.wav"
-    total, chapters = build_playlist_audio(wav, minutes, rng, sc.ambience)
+    total, chapters = build_playlist_audio(wav, minutes, rng, sc.ambience, max_minutes)
     # seamless loop clip
     loop_mp4 = out_dir / f"{stem}-loop.mp4"
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
@@ -398,7 +407,7 @@ def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, scene=None, **_
     inst = "Christmas Piano" if sum(1 for c in chapters if c[2] == "Piano") >= len(chapters) / 3 else "Instrumental Christmas Music"
     sound = {"fire": "Crackling Fireplace", "fire_out": "Crackling Fire & Snowfall", "wind": "Gentle Winter Wind"}[sc.ambience]
     use = str(rng.choice(["Sleep & Relaxation", "Relaxing, Study & Sleep", "Deep Focus & Calm", "a Peaceful Christmas Eve"]))
-    hours = f"{minutes // 60} Hour" if minutes % 60 == 0 else f"{minutes} Minutes"
+    hours = f"{minutes // 60} Hour" if minutes >= 60 and minutes % 60 == 0 else f"{max(1, int(total // 60))} Minutes"
     title = f"{mood} {sc.base} ❄ Soft {inst} & {sound} | {hours} for {use}"
     if len(title) > 100:
         title = f"{mood} {sc.base} ❄ {inst} & {sound} | {hours}"
