@@ -409,8 +409,12 @@ def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, max_minutes=Non
     use = str(rng.choice(["Sleep & Relaxation", "Relaxing, Study & Sleep", "Deep Focus & Calm", "a Peaceful Christmas Eve"]))
     hours = f"{minutes // 60} Hour" if minutes >= 60 and minutes % 60 == 0 else f"{max(1, int(total // 60))} Minutes"
     title = f"{mood} {sc.base} ❄ Soft {inst} & {sound} | {hours} for {use}"
-    if len(title) > 100:
-        title = f"{mood} {sc.base} ❄ {inst} & {sound} | {hours}"
+    for alt in (f"{mood} {sc.base} ❄ {inst} & {sound} | {hours}",   # YouTube rejects titles over 100 chars
+                f"{sc.base} ❄ {inst} & {sound} | {hours}",
+                f"{sc.base} ❄ {inst} | {hours}"):
+        if len(title) <= 100:
+            break
+        title = alt
     thumb = out_dir / f"{stem}.jpg"
     thumbnail(sc, thumb, sc.label, f"Soft {inst.replace('Instrumental ', '')}  •  {sound}  •  {hours}")
     lines = []
