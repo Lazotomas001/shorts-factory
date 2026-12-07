@@ -221,6 +221,16 @@
    "key": "count-umbrella-5",
    "at": "2026-12-06T17:32:31+00:00",
    "title": "Let's Count 5 Umbrellas! \u2602\ufe0f Counting for Toddlers"
+  },
+  {
+   "key": "share-cat-cow-bunny-duck",
+   "at": "2026-12-07T12:55:39+00:00",
+   "title": "Tuko Shares Snacks with Farm Animals \ud83d\udc31 | Learn Animals & Food for Toddlers"
+  },
+  {
+   "key": "jungle-lion-tiger-parrot-elephant",
+   "at": "2026-12-07T12:56:33+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83e\udd81 Animal Sounds for Kids | Lion, Tiger, Parrot, Elephant"
   }
  ],
  "holiday": [
@@ -359,6 +369,23 @@
    "key": "cozy-fireplace-60min-1",
    "at": "2026-12-06T17:35:27+00:00",
    "title": "Cozy Christmas by the Fireplace \u2744 Christmas Piano & Crackling Fireplace | 1 Hour"
+  },
+  {
+   "key": "cozy-fireplace-12min-1",
+   "at": "2026-12-07T12:57:39+00:00",
+   "title": "Cozy Christmas by the Fireplace \u2744 Christmas Piano & Crackling Fireplace | 13 Minutes"
+  }
+ ],
+ "kids:share": [
+  {
+   "key": "share-cat-cow-bunny-duck",
+   "at": "2026-12-07T12:55:39+00:00"
+  }
+ ],
+ "kids:jungle": [
+  {
+   "key": "jungle-lion-tiger-parrot-elephant",
+   "at": "2026-12-07T12:56:33+00:00"
   }
  ]
 }
