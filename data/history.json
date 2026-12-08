@@ -231,6 +231,16 @@
    "key": "jungle-lion-tiger-parrot-elephant",
    "at": "2026-12-07T12:56:33+00:00",
    "title": "Who's Hiding in the Jungle? \ud83e\udd81 Animal Sounds for Kids | Lion, Tiger, Parrot, Elephant"
+  },
+  {
+   "key": "copyme-spin-wiggle-stretch-squish-rocket",
+   "at": "2026-12-08T00:01:04+00:00",
+   "title": "Copy Me! \ud83d\ude80 Bubbo & Zuzu Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "share-dog-chick-sheep-pig",
+   "at": "2026-12-08T00:01:38+00:00",
+   "title": "Mimi Shares Snacks with Farm Animals \ud83d\udc36 | Learn Animals & Food for Toddlers"
   }
  ],
  "holiday": [
@@ -374,12 +384,21 @@
    "key": "cozy-fireplace-12min-1",
    "at": "2026-12-07T12:57:39+00:00",
    "title": "Cozy Christmas by the Fireplace \u2744 Christmas Piano & Crackling Fireplace | 13 Minutes"
+  },
+  {
+   "key": "cozy-fireplace-12min-1",
+   "at": "2026-12-08T00:02:18+00:00",
+   "title": "Warm Christmas by the Fireplace \u2744 Instrumental Christmas Music & Crackling Fireplace | 13 Minutes"
   }
  ],
  "kids:share": [
   {
    "key": "share-cat-cow-bunny-duck",
    "at": "2026-12-07T12:55:39+00:00"
+  },
+  {
+   "key": "share-dog-chick-sheep-pig",
+   "at": "2026-12-08T00:01:38+00:00"
   }
  ],
  "kids:jungle": [
