@@ -241,6 +241,16 @@
    "key": "share-dog-chick-sheep-pig",
    "at": "2026-12-08T00:01:38+00:00",
    "title": "Mimi Shares Snacks with Farm Animals \ud83d\udc36 | Learn Animals & Food for Toddlers"
+  },
+  {
+   "key": "jungle-snake-frog-monkey-hippo",
+   "at": "2026-12-09T13:08:58+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83d\udc0d Animal Sounds for Kids | Snake, Frog, Monkey, Hippo"
+  },
+  {
+   "key": "copyme-wiggle-tiny-stretch-jump-boingy",
+   "at": "2026-12-09T13:09:30+00:00",
+   "title": "Copy Me! \ud83e\udd2a Pip & Tuko Silly Copy Game | Funny Cartoon for Kids"
   }
  ],
  "holiday": [
@@ -389,6 +399,11 @@
    "key": "cozy-fireplace-12min-1",
    "at": "2026-12-08T00:02:18+00:00",
    "title": "Warm Christmas by the Fireplace \u2744 Instrumental Christmas Music & Crackling Fireplace | 13 Minutes"
+  },
+  {
+   "key": "cozy-fireplace-12min-1",
+   "at": "2026-12-09T13:10:31+00:00",
+   "title": "Cozy Christmas by the Fireplace \u2744 Instrumental Christmas Music & Crackling Fireplace | 12 Minutes"
   }
  ],
  "kids:share": [
@@ -405,6 +420,10 @@
   {
    "key": "jungle-lion-tiger-parrot-elephant",
    "at": "2026-12-07T12:56:33+00:00"
+  },
+  {
+   "key": "jungle-snake-frog-monkey-hippo",
+   "at": "2026-12-09T13:08:58+00:00"
   }
  ]
 }
