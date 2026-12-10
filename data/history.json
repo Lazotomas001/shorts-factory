@@ -251,6 +251,16 @@
    "key": "copyme-wiggle-tiny-stretch-jump-boingy",
    "at": "2026-12-09T13:09:30+00:00",
    "title": "Copy Me! \ud83e\udd2a Pip & Tuko Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "share-chick-pig-cat-cow",
+   "at": "2026-12-10T00:10:44+00:00",
+   "title": "Tuko Shares Snacks with Farm Animals \ud83d\udc25 | Learn Animals & Food for Toddlers"
+  },
+  {
+   "key": "jungle-frog-tiger-monkey-lion",
+   "at": "2026-12-10T00:11:32+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83d\udc38 Animal Sounds for Kids | Frog, Tiger, Monkey, Lion"
   }
  ],
  "holiday": [
@@ -404,6 +414,11 @@
    "key": "cozy-fireplace-12min-1",
    "at": "2026-12-09T13:10:31+00:00",
    "title": "Cozy Christmas by the Fireplace \u2744 Instrumental Christmas Music & Crackling Fireplace | 12 Minutes"
+  },
+  {
+   "key": "cozy-village-12min-1",
+   "at": "2026-12-10T00:12:30+00:00",
+   "title": "Relaxing Snowy Christmas Village Night \u2744 Christmas Piano & Gentle Winter Wind | 12 Minutes"
   }
  ],
  "kids:share": [
@@ -414,6 +429,10 @@
   {
    "key": "share-dog-chick-sheep-pig",
    "at": "2026-12-08T00:01:38+00:00"
+  },
+  {
+   "key": "share-chick-pig-cat-cow",
+   "at": "2026-12-10T00:10:44+00:00"
   }
  ],
  "kids:jungle": [
@@ -424,6 +443,10 @@
   {
    "key": "jungle-snake-frog-monkey-hippo",
    "at": "2026-12-09T13:08:58+00:00"
+  },
+  {
+   "key": "jungle-frog-tiger-monkey-lion",
+   "at": "2026-12-10T00:11:32+00:00"
   }
  ]
 }
