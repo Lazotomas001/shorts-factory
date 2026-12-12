@@ -275,6 +275,16 @@
    "key": "count-house-9",
    "at": "2026-12-11T02:42:21+00:00",
    "title": "Let's Count 9 Houses! \ud83c\udfe0 Counting for Toddlers"
+  },
+  {
+   "key": "copyme-spin-wiggle-tiny-big-dizzy",
+   "at": "2026-12-12T02:33:40+00:00",
+   "title": "Copy Me! \ud83d\ude35 Zuzu & Tuko Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "share-cat-dog-bunny-pig",
+   "at": "2026-12-12T02:34:30+00:00",
+   "title": "Zuzu Shares Snacks with Farm Animals \ud83d\udc31 | Learn Animals & Food for Toddlers"
   }
  ],
  "holiday": [
@@ -438,6 +448,11 @@
    "key": "cozy-cabin-12min-1",
    "at": "2026-12-11T02:43:08+00:00",
    "title": "Relaxing Christmas Cabin by the Lake \u2744 Christmas Piano & Crackling Fire & Snowfall | 13 Minutes"
+  },
+  {
+   "key": "cozy-fireplace-12min-1",
+   "at": "2026-12-12T02:35:20+00:00",
+   "title": "Warm Christmas by the Fireplace \u2744 Instrumental Christmas Music & Crackling Fireplace | 13 Minutes"
   }
  ],
  "kids:share": [
@@ -452,6 +467,10 @@
   {
    "key": "share-chick-pig-cat-cow",
    "at": "2026-12-10T00:10:44+00:00"
+  },
+  {
+   "key": "share-cat-dog-bunny-pig",
+   "at": "2026-12-12T02:34:30+00:00"
   }
  ],
  "kids:jungle": [
