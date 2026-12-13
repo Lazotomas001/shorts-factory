@@ -63,6 +63,10 @@
   {
    "key": "count-house",
    "at": "2026-12-11T02:42:21+00:00"
+  },
+  {
+   "key": "count-star",
+   "at": "2026-12-13T01:14:23+00:00"
   }
  ],
  "kids": [
@@ -285,6 +289,16 @@
    "key": "share-cat-dog-bunny-pig",
    "at": "2026-12-12T02:34:30+00:00",
    "title": "Zuzu Shares Snacks with Farm Animals \ud83d\udc31 | Learn Animals & Food for Toddlers"
+  },
+  {
+   "key": "count-star-5",
+   "at": "2026-12-13T01:14:23+00:00",
+   "title": "Let's Count 5 Stars! \u2b50 Counting for Toddlers"
+  },
+  {
+   "key": "jungle-elephant-parrot-monkey-frog",
+   "at": "2026-12-13T01:14:56+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83d\udc18 Animal Sounds for Kids | Elephant, Parrot, Monkey, Frog"
   }
  ],
  "holiday": [
@@ -453,6 +467,11 @@
    "key": "cozy-fireplace-12min-1",
    "at": "2026-12-12T02:35:20+00:00",
    "title": "Warm Christmas by the Fireplace \u2744 Instrumental Christmas Music & Crackling Fireplace | 13 Minutes"
+  },
+  {
+   "key": "cozy-village-12min-1",
+   "at": "2026-12-13T01:15:40+00:00",
+   "title": "Peaceful Snowy Christmas Village Night \u2744 Christmas Piano & Gentle Winter Wind | 13 Minutes"
   }
  ],
  "kids:share": [
@@ -485,6 +504,10 @@
   {
    "key": "jungle-frog-tiger-monkey-lion",
    "at": "2026-12-10T00:11:32+00:00"
+  },
+  {
+   "key": "jungle-elephant-parrot-monkey-frog",
+   "at": "2026-12-13T01:14:56+00:00"
   }
  ]
 }
