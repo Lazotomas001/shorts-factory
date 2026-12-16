@@ -323,6 +323,16 @@
    "key": "shadow-fish-tree-umbrella-flower",
    "at": "2026-12-15T06:45:14+00:00",
    "title": "Guess the Shadow! \ud83d\udd0d Fun Guessing Game for Kids | Fish, Trees, Umbrellas, Flowers"
+  },
+  {
+   "key": "share-sheep-pig-cat-bunny",
+   "at": "2026-12-16T04:23:49+00:00",
+   "title": "Mimi Shares Snacks with Farm Animals \ud83d\udc11 | Learn Animals & Food for Toddlers"
+  },
+  {
+   "key": "jungle-parrot-tiger-snake-frog",
+   "at": "2026-12-16T04:24:34+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83e\udd9c Animal Sounds for Kids | Parrot, Tiger, Snake, Frog"
   }
  ],
  "holiday": [
@@ -506,6 +516,11 @@
    "key": "cozy-village-12min-1",
    "at": "2026-12-15T06:46:25+00:00",
    "title": "Cozy Snowy Christmas Village Night \u2744 Christmas Piano & Gentle Winter Wind | 13 Minutes"
+  },
+  {
+   "key": "cozy-village-12min-1",
+   "at": "2026-12-16T04:25:26+00:00",
+   "title": "Snowy Christmas Village Night \u2744 Instrumental Christmas Music & Gentle Winter Wind | 12 Minutes"
   }
  ],
  "kids:share": [
@@ -528,6 +543,10 @@
   {
    "key": "share-chick-cow-cat-duck",
    "at": "2026-12-14T01:02:31+00:00"
+  },
+  {
+   "key": "share-sheep-pig-cat-bunny",
+   "at": "2026-12-16T04:23:49+00:00"
   }
  ],
  "kids:jungle": [
@@ -546,6 +565,10 @@
   {
    "key": "jungle-elephant-parrot-monkey-frog",
    "at": "2026-12-13T01:14:56+00:00"
+  },
+  {
+   "key": "jungle-parrot-tiger-snake-frog",
+   "at": "2026-12-16T04:24:34+00:00"
   }
  ]
 }
