@@ -343,6 +343,16 @@
    "key": "copyme-squish-spin-jump-stretch-rocket",
    "at": "2026-12-17T12:55:10+00:00",
    "title": "Copy Me! \ud83d\ude80 Mimi & Zuzu Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "jungle-parrot-frog-monkey-elephant",
+   "at": "2026-12-18T15:49:34+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83e\udd9c Animal Sounds for Kids | Parrot, Frog, Monkey, Elephant"
+  },
+  {
+   "key": "share-cat-cow-duck-bunny",
+   "at": "2026-12-18T15:50:15+00:00",
+   "title": "Mimi Shares Snacks with Farm Animals \ud83d\udc31 | Learn Animals & Food for Toddlers"
   }
  ],
  "holiday": [
@@ -536,6 +546,11 @@
    "key": "cozy-village-12min-1",
    "at": "2026-12-17T12:56:18+00:00",
    "title": "Relaxing Snowy Christmas Village Night \u2744 Christmas Piano & Gentle Winter Wind | 13 Minutes"
+  },
+  {
+   "key": "cozy-village-12min-1",
+   "at": "2026-12-18T15:50:54+00:00",
+   "title": "Soothing Snowy Christmas Village Night \u2744 Christmas Piano & Gentle Winter Wind | 13 Minutes"
   }
  ],
  "kids:share": [
@@ -562,6 +577,10 @@
   {
    "key": "share-sheep-pig-cat-bunny",
    "at": "2026-12-16T04:23:49+00:00"
+  },
+  {
+   "key": "share-cat-cow-duck-bunny",
+   "at": "2026-12-18T15:50:15+00:00"
   }
  ],
  "kids:jungle": [
@@ -584,6 +603,10 @@
   {
    "key": "jungle-parrot-tiger-snake-frog",
    "at": "2026-12-16T04:24:34+00:00"
+  },
+  {
+   "key": "jungle-parrot-frog-monkey-elephant",
+   "at": "2026-12-18T15:49:34+00:00"
   }
  ]
 }
