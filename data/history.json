@@ -363,6 +363,16 @@
    "key": "shadow-star-umbrella-flower-fish",
    "at": "2026-12-19T15:02:08+00:00",
    "title": "Guess the Shadow! \ud83d\udd0d Fun Guessing Game for Kids | Stars, Umbrellas, Flowers, Fish"
+  },
+  {
+   "key": "copyme-spin-tiny-wiggle-squish-boingy",
+   "at": "2026-12-20T12:54:55+00:00",
+   "title": "Copy Me! \ud83e\udd2a Bubbo & Pip Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "jungle-lion-elephant-parrot-tiger",
+   "at": "2026-12-20T12:55:34+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83e\udd81 Animal Sounds for Kids | Lion, Elephant, Parrot, Tiger"
   }
  ],
  "holiday": [
@@ -566,6 +576,11 @@
    "key": "cozy-fireplace-12min-1",
    "at": "2026-12-19T15:03:00+00:00",
    "title": "Warm Christmas by the Fireplace \u2744 Instrumental Christmas Music & Crackling Fireplace | 13 Minutes"
+  },
+  {
+   "key": "cozy-village-12min-1",
+   "at": "2026-12-20T12:56:07+00:00",
+   "title": "Snowy Christmas Village Night \u2744 Instrumental Christmas Music & Gentle Winter Wind | 13 Minutes"
   }
  ],
  "kids:share": [
@@ -622,6 +637,10 @@
   {
    "key": "jungle-parrot-frog-monkey-elephant",
    "at": "2026-12-18T15:49:34+00:00"
+  },
+  {
+   "key": "jungle-lion-elephant-parrot-tiger",
+   "at": "2026-12-20T12:55:34+00:00"
   }
  ]
 }
