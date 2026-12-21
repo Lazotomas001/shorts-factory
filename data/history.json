@@ -373,6 +373,16 @@
    "key": "jungle-lion-elephant-parrot-tiger",
    "at": "2026-12-20T12:55:34+00:00",
    "title": "Who's Hiding in the Jungle? \ud83e\udd81 Animal Sounds for Kids | Lion, Elephant, Parrot, Tiger"
+  },
+  {
+   "key": "share-bunny-cow-chick-pig",
+   "at": "2026-12-21T12:39:07+00:00",
+   "title": "Mimi Shares Snacks with Farm Animals \ud83d\udc30 | Learn Animals & Food for Toddlers"
+  },
+  {
+   "key": "colors-ball:pink-car:purple-umbrella:yellow-heart:blue",
+   "at": "2026-12-21T12:39:36+00:00",
+   "title": "Learn Colors with Bubbo! \ud83c\udf08 Pink Purple Yellow Blue | Toddler Learning"
   }
  ],
  "holiday": [
@@ -581,6 +591,11 @@
    "key": "cozy-village-12min-1",
    "at": "2026-12-20T12:56:07+00:00",
    "title": "Snowy Christmas Village Night \u2744 Instrumental Christmas Music & Gentle Winter Wind | 13 Minutes"
+  },
+  {
+   "key": "cozy-village-12min-1",
+   "at": "2026-12-21T12:40:40+00:00",
+   "title": "Cozy Snowy Christmas Village Night \u2744 Instrumental Christmas Music & Gentle Winter Wind | 12 Minutes"
   }
  ],
  "kids:share": [
@@ -611,6 +626,10 @@
   {
    "key": "share-cat-cow-duck-bunny",
    "at": "2026-12-18T15:50:15+00:00"
+  },
+  {
+   "key": "share-bunny-cow-chick-pig",
+   "at": "2026-12-21T12:39:07+00:00"
   }
  ],
  "kids:jungle": [
