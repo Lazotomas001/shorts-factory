@@ -15,7 +15,9 @@ channels:
     upload_mode: manual
     made_for_kids: true                # REQUIRED for content aimed at children (COPPA)
     publish_hours_utc: [12, 22]
-    trend_queries: ["counting for toddlers", "learn colors for kids", "nursery rhymes shorts", "kids cartoon learning"]
+    trend_queries: ["counting for toddlers", "learn colors for kids", "nursery rhymes shorts", "kids cartoon learning",
+                    "animal sounds for kids", "funny cartoon for toddlers"]
+    trend_durations: [short]
 
   holiday:                             # (old Shorts version of the Christmas channel, replaced by holiday_long)
     name: "Cozy Christmas Sing-Along (Shorts)"
@@ -39,6 +41,7 @@ channels:
     made_for_kids: false
     publish_hours_utc: [22]            # 5pm New York
     trend_queries: ["relaxing christmas music fireplace", "cozy christmas ambience", "christmas piano instrumental", "christmas cabin ambience"]
+    trend_durations: [long, medium]    # ambience videos are long; Shorts would skew the research
 
   holiday_long:                        # (sing-along carols with lyrics; kept but switched off)
     name: "Christmas Sing-Along"

@@ -156,8 +156,8 @@ def pick_format(rng, ledger, channel="kids"):
     alias = {"count": "counting", "share": "sharing"}
     recent = [alias.get(k.split("-")[0], k.split("-")[0]) for k in ledger.recent(channel, 2)]
     fmts = [f for f in FORMAT_WEIGHTS if f not in recent] or list(FORMAT_WEIGHTS)
-    w = [FORMAT_WEIGHTS[f] for f in fmts]
-    return str(rng.choice(fmts, p=[x / sum(w) for x in w]))
+    from factory import trends
+    return trends.weighted(rng, fmts, trends.load(channel), "format", base=FORMAT_WEIGHTS)
 
 
 def make_story(out_dir: Path, rng, ledger, channel, fmt, char):

@@ -12,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-from factory import audio
+from factory import audio, trends
 from channels.carol_book import SONGS
 from channels.holiday_long import Arrangement, render_audio, vgrad, tree, star_shape, LIGHTS, font
 
@@ -312,7 +312,7 @@ def cozy_song(key):
     return s
 
 
-def build_playlist_audio(wav_path, minutes, rng, scene_ambience, max_minutes=None):
+def build_playlist_audio(wav_path, minutes, rng, scene_ambience, max_minutes=None, trend=None):
     """Fill ~`minutes` with whole songs. With `max_minutes`, never exceed that length: a song that would
     overshoot is swapped for another one that fits, and the playlist ends when nothing fits."""
     keys = list(SONGS)
@@ -335,7 +335,7 @@ def build_playlist_audio(wav_path, minutes, rng, scene_ambience, max_minutes=Non
             choices = [str(k) for k in rng.permutation([k for k in keys if k != last])]
             mix = None
             for key in choices:
-                lead = str(rng.choice(list(LEADS)))
+                lead = trends.weighted(rng, list(LEADS), trend, "lead")
                 song = cozy_song(key)
                 transpose = song.get("transpose", 0) + int(rng.integers(-2, 2))
                 arr = Arrangement(song, rng, lead, transpose)
@@ -378,13 +378,15 @@ def thumbnail(scene, path, line1, line2):
 
 # ====================================================================== main
 def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, max_minutes=None, scene=None, **_):
-    scene = scene or _.get("song_key") or ledger.pick_fresh(channel + ":scene", list(SCENES), rng)
+    trend = trends.load(channel)
+    last = [k.split("-")[1] for k in ledger.recent(channel, 1) if k.count("-") >= 2]
+    scene = scene or _.get("song_key") or trends.weighted(rng, list(SCENES), trend, "scene", avoid=last)
     sc = SCENES[scene](rng)
     out_dir.mkdir(parents=True, exist_ok=True)
     n = len(list(out_dir.glob("cozy-*.mp4")))
     stem = f"cozy-{scene}-{minutes}min-{n + 1}"
     wav = out_dir / f"{stem}.wav"
-    total, chapters = build_playlist_audio(wav, minutes, rng, sc.ambience, max_minutes)
+    total, chapters = build_playlist_audio(wav, minutes, rng, sc.ambience, max_minutes, trend)
     # seamless loop clip
     loop_mp4 = out_dir / f"{stem}-loop.mp4"
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
@@ -403,7 +405,8 @@ def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, max_minutes=Non
     loop_mp4.unlink()
     wav.unlink()
     # ------------- metadata
-    mood = str(rng.choice(["Cozy", "Peaceful", "Soothing", "Warm", "Relaxing"]))
+    mood = trends.weighted(rng, ["Cozy", "Peaceful", "Soothing", "Warm", "Relaxing", "Calm", "Quiet", "Gentle"],
+                           trend, "mood", base={"Calm": 0.6, "Quiet": 0.6, "Gentle": 0.6})
     inst = "Christmas Piano" if sum(1 for c in chapters if c[2] == "Piano") >= len(chapters) / 3 else "Instrumental Christmas Music"
     sound = {"fire": "Crackling Fireplace", "fire_out": "Crackling Fire & Snowfall", "wind": "Gentle Winter Wind"}[sc.ambience]
     use = str(rng.choice(["Sleep & Relaxation", "Relaxing, Study & Sleep", "Deep Focus & Calm", "a Peaceful Christmas Eve"]))

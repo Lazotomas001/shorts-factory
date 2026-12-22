@@ -72,13 +72,14 @@ def _get(url, params):
         return json.loads(r.read())
 
 
-def research(queries, api_key, days=30, per_query=25):
-    """Top recent Shorts per query, ranked by views/day. Uses ~100 units per query."""
+def research(queries, api_key, days=30, per_query=25, durations=("short",)):
+    """Top recent videos per query and duration ("short" <4 min, "medium" 4-20, "long" >20), ranked by views/day.
+    Uses ~101 quota units per query per duration (free daily quota: 10,000)."""
     after = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat().replace("+00:00", "Z")
     rows = []
-    for q in queries:
+    for q, dur in ((q, d) for q in queries for d in durations):
         s = _get("https://www.googleapis.com/youtube/v3/search",
-                 {"part": "snippet", "q": q, "type": "video", "videoDuration": "short", "order": "viewCount",
+                 {"part": "snippet", "q": q, "type": "video", "videoDuration": dur, "order": "viewCount",
                   "publishedAfter": after, "maxResults": per_query, "key": api_key})
         ids = [i["id"]["videoId"] for i in s.get("items", [])]
         if not ids:
@@ -91,7 +92,9 @@ def research(queries, api_key, days=30, per_query=25):
             views = int(it["statistics"].get("viewCount", 0))
             rows.append({"query": q, "title": it["snippet"]["title"], "channel": it["snippet"]["channelTitle"],
                          "views": views, "views_per_day": int(views / age), "duration": it["contentDetails"]["duration"],
-                         "tags": it["snippet"].get("tags", [])[:15], "url": f"https://youtube.com/shorts/{it['id']}"})
+                         "tags": it["snippet"].get("tags", [])[:15],
+                         "url": (f"https://youtube.com/shorts/{it['id']}" if dur == "short"
+                                 else f"https://www.youtube.com/watch?v={it['id']}")})
     rows.sort(key=lambda r: -r["views_per_day"])
     return rows
 
@@ -106,7 +109,7 @@ def report_markdown(rows, top=40):
     lines = ["# Trend report", "", f"Generated {datetime.now():%Y-%m-%d %H:%M}", "",
              "## Most common title words", ", ".join(f"{w} ({c})" for w, c in words.most_common(25)), "",
              "## Most common tags", ", ".join(f"{w} ({c})" for w, c in tags.most_common(25)), "",
-             "## Top Shorts by views/day", "", "| views/day | views | title | channel |", "|---|---|---|---|"]
+             "## Top videos by views/day", "", "| views/day | views | title | channel |", "|---|---|---|---|"]
     for r in rows[:top]:
         title = r["title"].replace("|", "/")
         lines.append(f"| {r['views_per_day']:,} | {r['views']:,} | [{title}]({r['url']}) | {r['channel']} |")

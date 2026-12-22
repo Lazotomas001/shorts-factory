@@ -64,10 +64,14 @@ That's already a working pipeline in manual mode.
 
 ### 3. (Recommended) Trend research: free API key
 Google Cloud Console → new project → enable **YouTube Data API v3** → Credentials → **API key**.
-Add it as repo secret `YT_API_KEY`. The weekly *trend report* workflow then writes `reports/trends-<channel>-<date>.md`:
-the fastest-growing Shorts in each niche (views/day), common title words and tags. Use it to choose which formats to
-make more of (e.g. change `per_day`, add objects/songs, tweak titles). The code makes *similar types* of content to what's
-performing, never copies of it.
+Add it as repo secret `YT_API_KEY`. Every morning the Daily Shorts workflow then researches each channel's
+`trend_queries` (Shorts for kids; 4-20 min and 20+ min videos for cozy), ranks videos by views/day and saves
+`data/trends/<channel>.json` plus a readable `data/trends/<channel>.md`. Today's videos lean toward what is trending:
+scene, lead instrument and title mood for cozy, format for kids. Every option keeps a chance and yesterday's pick is
+avoided, so the channel stays varied. Trending themes the code can't make yet (e.g. a snowy train window, dinosaurs)
+are listed under `gaps`; a weekly Claude task builds one as a new original scene/object and opens a pull request.
+The code makes *similar types* of content to what's performing, never copies of it: no titles, thumbnails, footage
+or melodies are taken. Without the key, research is skipped and picks are plain random.
 
 ### 4. (When ready) Fully automatic uploads
 1. Same Cloud project → OAuth consent screen (External, add yourself as test user, then **Publish app** so tokens don't

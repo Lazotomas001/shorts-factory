@@ -37,6 +37,18 @@ jobs:
       - name: Install Python packages
         if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
+      - name: Research what's doing well on YouTube (steers today's scenes, instruments, formats)
+        if: steps.guard.outputs.skip != 'true'
+        continue-on-error: true       # no research = videos still get made, with plain random picks
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: |
+          if [ -z "$YT_API_KEY" ]; then echo "No YT_API_KEY secret yet - skipping trend research"; exit 0; fi
+          if [ -n "${{ github.event.inputs.channel }}" ]; then
+            python run.py trends --channel "${{ github.event.inputs.channel }}"
+          else
+            python run.py trends
+          fi
       - name: Make (and upload) today's Shorts
         if: steps.guard.outputs.skip != 'true'
         env:
@@ -52,12 +64,12 @@ jobs:
           else
             python run.py daily
           fi
-      - name: Save no-repeat history
+      - name: Save no-repeat history and trend research
         if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          git add data/history.json
+          git add data/history.json data/trends 2>/dev/null || git add data/history.json
           git commit -m "history: $(date -u +%F)" || echo "nothing to commit"
           git push
       - name: Hand over videos for review / manual upload

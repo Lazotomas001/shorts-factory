@@ -109,14 +109,29 @@ def cmd_make(args):
 
 
 def cmd_trends(args):
-    from factory import youtube
+    """Research what's doing well and save data/trends/<channel>.json, which steers the next videos.
+    No --channel = every enabled, in-season channel that has trend_queries. One channel failing doesn't stop the rest."""
+    from factory import trends, youtube
     key = os.environ.get("YT_API_KEY") or sys.exit("Set YT_API_KEY (free key from Google Cloud console).")
-    cfg = load_config()[args.channel]
-    rows = youtube.research(cfg["trend_queries"], key, days=args.days)
-    out = ROOT / "reports" / f"trends-{args.channel}-{date.today()}.md"
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(youtube.report_markdown(rows))
-    print(f"Wrote {out} ({len(rows)} videos analysed)")
+    cfgs = load_config()
+    names = [args.channel] if args.channel else [k for k, c in cfgs.items()
+                                                 if c.get("enabled") and in_season(c) and c.get("trend_queries")]
+    failed = 0
+    for name in names:
+        cfg = cfgs[name]
+        try:
+            rows = youtube.research(cfg["trend_queries"], key, days=cfg.get("trend_days", args.days),
+                                    durations=tuple(cfg.get("trend_durations", ["short"])))
+            t = trends.analyse(name, rows)
+            trends.save(name, t, youtube.report_markdown(rows))
+            w = ", ".join(f"{d}: {max(v, key=v.get)}" for d, v in t["weights"].items())
+            gaps = ", ".join(g["theme"] for g in t["gaps"][:3]) or "none"
+            print(f"[{name}] {t['videos_analysed']} videos analysed. Leaning {w}. Missing themes: {gaps}")
+        except Exception as e:  # keep the daily videos coming even if research fails
+            failed += 1
+            print(f"[{name}] trend research failed: {e}")
+    if failed == len(names) and names:
+        sys.exit(1)
 
 
 def cmd_auth(args):
@@ -163,7 +178,7 @@ def main():
     m.add_argument("--format", help="kids: jungle|copyme|sharing|counting|colors|shadow; holiday/holiday_long: song key, e.g. silent_night")
     m.add_argument("--seed", type=int); m.add_argument("--compilation", action="store_true")
     m.set_defaults(fn=cmd_make)
-    t = sub.add_parser("trends"); t.add_argument("--channel", required=True); t.add_argument("--days", type=int, default=30)
+    t = sub.add_parser("trends"); t.add_argument("--channel"); t.add_argument("--days", type=int, default=30)
     t.set_defaults(fn=cmd_trends)
     a = sub.add_parser("auth"); a.add_argument("--channel", required=True); a.add_argument("--secret", default="client_secret.json")
     a.set_defaults(fn=cmd_auth)
