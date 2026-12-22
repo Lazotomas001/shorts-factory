@@ -112,6 +112,15 @@ def cmd_trends(args):
     """Research what's doing well and save data/trends/<channel>.json, which steers the next videos.
     No --channel = every enabled, in-season channel that has trend_queries. One channel failing doesn't stop the rest."""
     from factory import trends, youtube
+    if args.rows:  # research gathered without an API key (e.g. read from YouTube search pages in a browser)
+        rows = json.loads(Path(args.rows).read_text())
+        for r in rows:
+            r.setdefault("tags", []); r.setdefault("views", r["views_per_day"]); r.setdefault("query", "")
+        t = trends.analyse(args.channel, rows)
+        trends.save(args.channel, t, youtube.report_markdown(rows))
+        print(f"[{args.channel}] {t['videos_analysed']} videos analysed. Weights: {t['weights']}. "
+              f"Missing themes: {[g['theme'] for g in t['gaps'][:3]]}")
+        return
     key = os.environ.get("YT_API_KEY") or sys.exit("Set YT_API_KEY (free key from Google Cloud console).")
     cfgs = load_config()
     names = [args.channel] if args.channel else [k for k, c in cfgs.items()
@@ -179,6 +188,7 @@ def main():
     m.add_argument("--seed", type=int); m.add_argument("--compilation", action="store_true")
     m.set_defaults(fn=cmd_make)
     t = sub.add_parser("trends"); t.add_argument("--channel"); t.add_argument("--days", type=int, default=30)
+    t.add_argument("--rows", help="JSON list of {title, channel, views_per_day, url[, tags]} gathered without the API (needs --channel)")
     t.set_defaults(fn=cmd_trends)
     a = sub.add_parser("auth"); a.add_argument("--channel", required=True); a.add_argument("--secret", default="client_secret.json")
     a.set_defaults(fn=cmd_auth)
