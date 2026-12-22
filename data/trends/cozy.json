@@ -1,0 +1,239 @@
+{
+ "channel": "cozy",
+ "generated": "2026-12-22T13:06:21+00:00",
+ "videos_analysed": 48,
+ "weights": {
+  "scene": {
+   "fireplace": 4.0,
+   "cabin": 2.487,
+   "village": 1.63
+  },
+  "lead": {
+   "piano": 4.0,
+   "harp": 1.0,
+   "music_box": 1.0,
+   "celesta": 1.0
+  },
+  "mood": {
+   "Cozy": 4.0,
+   "Peaceful": 1.283,
+   "Soothing": 1.0,
+   "Warm": 1.265,
+   "Relaxing": 2.118,
+   "Calm": 1.204,
+   "Quiet": 1.32,
+   "Gentle": 1.871
+  }
+ },
+ "gaps": [
+  {
+   "theme": "jazz",
+   "share": 0.339,
+   "examples": [
+    "Snowy Christmas Fireplace Ambience ⛄ Slow Piano Jazz & Crackling Fire for Cozy December Ni",
+    "Winter Fireplace ❄️🔥 Relaxing Christmas Jazz & Crackling Fire Sounds for a Cozy Snowy Nigh",
+    "Snoopy's Cozy Christmas Cabin by the Fireplace 🎄 Relaxing Christmas Jazz & Winter Ambience"
+   ]
+  },
+  {
+   "theme": "coffee shop",
+   "share": 0.107,
+   "examples": [
+    "Magical Christmas Ambience in a Winter Town ❄️ Sweet Jazz & Cozy Library Cafe for Happy Ho",
+    "Escape into a Cozy Christmas Café 🎄 Falling Snow, Crackling Fire & Relaxing Jazz",
+    "Christmas at the Train Station Cafe [NO AI] ~ Cozy Christmas Jazz Ambience with a Cracklin"
+   ]
+  },
+  {
+   "theme": "forest cabin",
+   "share": 0.061,
+   "examples": [
+    "\"Peaceful Christmas Forest \" Soft Holiday Instrumental Christmas Music by Tim Janis",
+    "Christmas in a Little Forest Paradise 🎄❄️ Warm Fireplace, Snowfall & Cozy Cabin Ambience",
+    "Snowy Cabin Patio Ambience 🕯️ Outdoor Fireplace Crackle & Winter Woods View"
+   ]
+  },
+  {
+   "theme": "train window",
+   "share": 0.023,
+   "examples": [
+    "Christmas at the Train Station Cafe [NO AI] ~ Cozy Christmas Jazz Ambience with a Cracklin"
+   ]
+  },
+  {
+   "theme": "bedroom / reading nook",
+   "share": 0.019,
+   "examples": [
+    "[NO ADS] Cozy Christmas Bedroom 🌧️ Heavy Rain on Window & Fireplace Crackling for Deep Sle"
+   ]
+  },
+  {
+   "theme": "rain",
+   "share": 0.019,
+   "examples": [
+    "[NO ADS] Cozy Christmas Bedroom 🌧️ Heavy Rain on Window & Fireplace Crackling for Deep Sle"
+   ]
+  },
+  {
+   "theme": "santa's workshop",
+   "share": 0.016,
+   "examples": [
+    "NO ADS🎄 Cozy Christmas Fireplace Ambience 🔥 Santa Claus, Magical Decorations & Crackling F"
+   ]
+  }
+ ],
+ "title_words": [
+  "christmas",
+  "cozy",
+  "ambience",
+  "fireplace",
+  "piano",
+  "snowy",
+  "ads",
+  "jazz",
+  "crackling",
+  "cabin",
+  "winter",
+  "relaxing",
+  "fire",
+  "instrumental",
+  "soft",
+  "sounds",
+  "roll",
+  "mid",
+  "sleep",
+  "holiday",
+  "snow",
+  "snowfall",
+  "deep",
+  "magical",
+  "night",
+  "quiet",
+  "nights",
+  "snoopy",
+  "peaceful",
+  "village"
+ ],
+ "top": [
+  {
+   "title": "Winter Fireplace ❄️🔥 Relaxing Christmas Jazz & Crackling Fire Sounds for a Cozy Snowy Night",
+   "channel": "Amber Fireplace Jazz",
+   "views_per_day": 95238,
+   "url": "https://www.youtube.com/watch?v=lh1pUP-D8-8"
+  },
+  {
+   "title": "Snowy Christmas Fireplace Ambience ⛄ Slow Piano Jazz & Crackling Fire for Cozy December Nights",
+   "channel": "Golden Hour Jazz",
+   "views_per_day": 60214,
+   "url": "https://www.youtube.com/watch?v=DPutqe5mkO0"
+  },
+  {
+   "title": "A Snowy Night at the Grinch's House | Oldies Playing in Another Room & Cozy Fireplace",
+   "channel": "Vintage Corner",
+   "views_per_day": 59000,
+   "url": "https://www.youtube.com/watch?v=ThpygCEoWi0"
+  },
+  {
+   "title": "Magical Christmas Ambience in a Winter Town ❄️ Sweet Jazz & Cozy Library Cafe for Happy Holidays 🎄",
+   "channel": "Positive Jazz Music",
+   "views_per_day": 58643,
+   "url": "https://www.youtube.com/watch?v=nimdSEKPCYA"
+  },
+  {
+   "title": "Relaxing Instrumental Christmas Music 🎄 Piano with Cozy Fireplace & Snowy Cabin Ambience ❄️🔥",
+   "channel": "Christmas Glow Ambience",
+   "views_per_day": 56846,
+   "url": "https://www.youtube.com/watch?v=QoRFRYES-ho"
+  },
+  {
+   "title": "(NO ADS) Get Cozy on a Winter Porch 🎄❄️ Soft Christmas Music, a Crackling Fire & Snow-Covered Pines",
+   "channel": "Melody Relaxation",
+   "views_per_day": 56000,
+   "url": "https://www.youtube.com/watch?v=bHTiZUD3G9s"
+  },
+  {
+   "title": "(No Ads) Cozy Snowy Christmas Cabin Ambience 🎄 Relaxing Piano Music & Crackling Fireplace Sounds",
+   "channel": "Christmas Winter Snow",
+   "views_per_day": 52071,
+   "url": "https://www.youtube.com/watch?v=g79YvtMlhX0"
+  },
+  {
+   "title": "\"Peaceful Christmas Forest \" Soft Holiday Instrumental Christmas Music by Tim Janis",
+   "channel": "Tim Janis",
+   "views_per_day": 47214,
+   "url": "https://www.youtube.com/watch?v=xL2Hpa1XPWQ"
+  },
+  {
+   "title": "Relaxing Christmas Carol Music 🎁 Quiet and Comfortable Instrumental Music, Christmas Ambience 2027",
+   "channel": "Relaxing Christmas Melodies",
+   "views_per_day": 43571,
+   "url": "https://www.youtube.com/watch?v=mkBUenre45Q"
+  },
+  {
+   "title": "Relaxing Christmas Carol Music🎄Quiet and Comfortable Instrumental Music🎄Cozy and Calm Holiday Songs",
+   "channel": "Christmas Piano Bliss",
+   "views_per_day": 41714,
+   "url": "https://www.youtube.com/watch?v=F2px_qfJCJg"
+  },
+  {
+   "title": "Christmas at the Train Station Cafe [NO AI] ~ Cozy Christmas Jazz Ambience with a Crackling Fire",
+   "channel": "Calmed By Nature",
+   "views_per_day": 37357,
+   "url": "https://www.youtube.com/watch?v=7UPrDEzZ5zE"
+  },
+  {
+   "title": "(No Ads) Winter Cabin Christmas Ambience ❄️ Soft Piano & Crackling Fire",
+   "channel": "Silent Corner",
+   "views_per_day": 30000,
+   "url": "https://www.youtube.com/watch?v=cDTmq44MRac"
+  },
+  {
+   "title": "A Cozy Christmas Night in the Grinch's Cave 💚 | Whoville Snowfall Ambience & Cozy Fireplace",
+   "channel": "Ambient Yearbook",
+   "views_per_day": 27857,
+   "url": "https://www.youtube.com/watch?v=1k_8eK0rNEw"
+  },
+  {
+   "title": "🎄 Christmas Fireplace Ambience in the Alps ❄️ Snowy Mountain Village Scene & Soft Piano Jazz",
+   "channel": "Relax On Fire",
+   "views_per_day": 23333,
+   "url": "https://www.youtube.com/watch?v=2IxRMHIc60Y"
+  },
+  {
+   "title": "Christmas Snoopy Ambience by the Fireplace | Winter Snow Cozy Jazz for a Quiet Nights",
+   "channel": "Snoopy’s Doghouse Sessions",
+   "views_per_day": 23286,
+   "url": "https://www.youtube.com/watch?v=z5Fb7yRZXQk"
+  },
+  {
+   "title": "(No Ads) Cozy Christmas Cabin Ambience | Warm Fireplace Sounds & Snowfall for Deep Sleep",
+   "channel": "Christmas Winter Snow",
+   "views_per_day": 20000,
+   "url": "https://www.youtube.com/watch?v=6h1OFBU8iU4"
+  },
+  {
+   "title": "Christmas Fireplace Jazz Music ⛄ Relaxing Piano Jazz & Crackling Fire for Cozy Winter Nights",
+   "channel": "Golden Hour Jazz",
+   "views_per_day": 19714,
+   "url": "https://www.youtube.com/watch?v=7iZT81e4WL4"
+  },
+  {
+   "title": "(NO ADS) You Won't Want to Get Out of This Bed 🧸 Christmas Cabin Ambience | Fire & Snow",
+   "channel": "Christmas Ambience • Cozy & Warm",
+   "views_per_day": 19643,
+   "url": "https://www.youtube.com/watch?v=75Vx75IQ34s"
+  },
+  {
+   "title": "Christmas in Radio City New York 🎄 Vintage Frame TV Art & Cozy Ambience",
+   "channel": "Wondrous Frames",
+   "views_per_day": 19083,
+   "url": "https://www.youtube.com/watch?v=xIoaXK9E_Do"
+  },
+  {
+   "title": "(NO MID-ROLL ADS) Instrumental Christmas Music & Crackling Fire 🎄  Piano for Cozy Snowfall Ambience",
+   "channel": "Relaxing Christmas Songs",
+   "views_per_day": 17619,
+   "url": "https://www.youtube.com/watch?v=rF-yuyAGFLg"
+  }
+ ]
+}
