@@ -383,6 +383,16 @@
    "key": "colors-ball:pink-car:purple-umbrella:yellow-heart:blue",
    "at": "2026-12-21T12:39:36+00:00",
    "title": "Learn Colors with Bubbo! \ud83c\udf08 Pink Purple Yellow Blue | Toddler Learning"
+  },
+  {
+   "key": "jungle-hippo-elephant-lion-frog",
+   "at": "2026-12-22T12:39:01+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83e\udd9b Animal Sounds for Kids | Hippo, Elephant, Lion, Frog"
+  },
+  {
+   "key": "copyme-wiggle-tiny-big-stretch-dizzy",
+   "at": "2026-12-22T12:39:23+00:00",
+   "title": "Copy Me! \ud83d\ude35 Bubbo & Tuko Silly Copy Game | Funny Cartoon for Kids"
   }
  ],
  "holiday": [
@@ -596,6 +606,11 @@
    "key": "cozy-village-12min-1",
    "at": "2026-12-21T12:40:40+00:00",
    "title": "Cozy Snowy Christmas Village Night \u2744 Instrumental Christmas Music & Gentle Winter Wind | 12 Minutes"
+  },
+  {
+   "key": "cozy-fireplace-12min-1",
+   "at": "2026-12-22T12:40:05+00:00",
+   "title": "Gentle Christmas by the Fireplace \u2744 Christmas Piano & Crackling Fireplace | 12 Minutes"
   }
  ],
  "kids:share": [
@@ -660,6 +675,10 @@
   {
    "key": "jungle-lion-elephant-parrot-tiger",
    "at": "2026-12-20T12:55:34+00:00"
+  },
+  {
+   "key": "jungle-hippo-elephant-lion-frog",
+   "at": "2026-12-22T12:39:01+00:00"
   }
  ]
 }
