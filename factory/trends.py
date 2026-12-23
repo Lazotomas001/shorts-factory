@@ -37,6 +37,7 @@ LEXICON = {
             "harp": ["harp"],
             "music_box": ["music box", "musicbox"],
             "celesta": ["celesta", "bells", "chimes", "glockenspiel"],
+            "jazz_piano": ["jazz", "jazzy", "electric piano"],
         },
         "mood": {
             "Cozy": ["cozy", "cosy"], "Peaceful": ["peaceful"], "Soothing": ["soothing"], "Warm": ["warm"],
@@ -48,7 +49,7 @@ LEXICON = {
             "train window": ["train"], "forest cabin": ["forest", "woods", "pine"],
             "coffee shop": ["coffee", "cafe", "café", "coffee shop"], "bedroom / reading nook": ["bedroom", "reading nook", "window seat"],
             "snowstorm": ["blizzard", "snowstorm", "snow storm"], "rain": ["rain", "rainy"],
-            "jazz": ["jazz"], "lofi": ["lofi", "lo-fi", "lo fi"], "guitar": ["guitar"],
+            "lofi": ["lofi", "lo-fi", "lo fi"], "guitar": ["guitar"],
             "strings / orchestra": ["orchestra", "orchestral", "strings", "violin"],
             "christmas tree close-up": ["christmas tree", "tree lights"], "kitchen / baking": ["kitchen", "baking", "cookies"],
             "northern lights": ["northern lights", "aurora"], "santa's workshop": ["workshop", "north pole", "santa"],

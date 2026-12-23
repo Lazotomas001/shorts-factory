@@ -105,7 +105,29 @@ def cello(f, dur):
     return s * a * rel * np.exp(-t * 0.25)
 
 
-INSTRUMENTS = {"music_box": music_box, "celesta": celesta, "bell": bell, "piano": piano, "harp": harp}
+def jazz_piano(f, dur):
+    """Warm electric-piano voice for slow Christmas jazz: FM tine (decaying index) + soft bell bark + slow tremolo."""
+    t = _t(dur + 0.6)
+    idx = 1.6 * np.exp(-t * 3.0) + 0.25                      # brighter attack, mellow sustain
+    s = np.sin(2 * np.pi * f * t + idx * np.sin(2 * np.pi * f * t))
+    s += 0.18 * np.sin(2 * np.pi * f * 7.0 * t) * np.exp(-t * 30)   # tine "bark"
+    s += 0.25 * np.sin(2 * np.pi * f * 2.0 * t) * np.exp(-t * 2.5)
+    trem = 1 - 0.12 * (0.5 - 0.5 * np.cos(2 * np.pi * 4.5 * t)) * np.minimum(1, t / 0.4)
+    rel = np.where(t < dur, 1, np.exp(-(t - dur) * 9))
+    return s * trem * _env(len(t), 0.003, 1.6, 0.1) * rel * 0.8
+
+
+def brush(rng, dur=0.18):
+    """Soft brushed-snare swish (filtered noise with a slow attack)."""
+    n = int(dur * SR)
+    x = np.diff(rng.standard_normal(n), prepend=0) * 0.5
+    x = np.convolve(x, np.ones(3) / 3, mode="same")
+    e = np.minimum(1, np.arange(n) / (0.02 * SR)) * np.exp(-np.arange(n) / SR / (dur / 3))
+    return x * e
+
+
+INSTRUMENTS = {"music_box": music_box, "celesta": celesta, "bell": bell, "piano": piano, "harp": harp,
+               "jazz_piano": jazz_piano}
 
 
 # ---------------------------------------------------------------- effects

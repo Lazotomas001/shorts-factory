@@ -19,7 +19,8 @@ from channels.holiday_long import Arrangement, render_audio, vgrad, tree, star_s
 W, H, FPS = 1920, 1080, 24
 LOOP = 30.0                      # seconds; every animation is periodic in LOOP so the clip loops seamlessly
 TAU = 2 * math.pi
-LEADS = {"piano": "Piano", "harp": "Harp", "music_box": "Music Box", "celesta": "Celesta"}
+LEADS = {"piano": "Piano", "harp": "Harp", "music_box": "Music Box", "celesta": "Celesta",
+         "jazz_piano": "Jazz Piano"}
 
 
 def osc(t, m, ph=0.0):
@@ -407,7 +408,9 @@ def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, max_minutes=Non
     # ------------- metadata
     mood = trends.weighted(rng, ["Cozy", "Peaceful", "Soothing", "Warm", "Relaxing", "Calm", "Quiet", "Gentle"],
                            trend, "mood", base={"Calm": 0.6, "Quiet": 0.6, "Gentle": 0.6})
-    inst = "Christmas Piano" if sum(1 for c in chapters if c[2] == "Piano") >= len(chapters) / 3 else "Instrumental Christmas Music"
+    n_lead = lambda name: sum(1 for c in chapters if c[2] == name)
+    inst = ("Christmas Jazz" if n_lead("Jazz Piano") >= len(chapters) / 3 else
+            "Christmas Piano" if n_lead("Piano") >= len(chapters) / 3 else "Instrumental Christmas Music")
     sound = {"fire": "Crackling Fireplace", "fire_out": "Crackling Fire & Snowfall", "wind": "Gentle Winter Wind"}[sc.ambience]
     use = str(rng.choice(["Sleep & Relaxation", "Relaxing, Study & Sleep", "Deep Focus & Calm", "a Peaceful Christmas Eve"]))
     hours = f"{minutes // 60} Hour" if minutes >= 60 and minutes % 60 == 0 else f"{max(1, int(total // 60))} Minutes"
@@ -429,10 +432,12 @@ def make(out_dir: Path, rng, ledger, channel="cozy", minutes=60, max_minutes=Non
             f"and soft {sound.lower()}. Perfect for relaxing, reading, studying, falling asleep or a calm Christmas evening.\n\n"
             "TRACKLIST\n" + "\n".join(lines) +
             "\n\nAll carols are public-domain melodies, newly arranged for this channel. Animation and music are original.\n\n"
-            "#christmasmusic #relaxingchristmasmusic #christmasambience #cozy #christmaspiano #fireplace")
+            "#christmasmusic #relaxingchristmasmusic #christmasambience #cozy #christmaspiano #fireplace"
+            + (" #christmasjazz" if inst == "Christmas Jazz" else ""))
     ledger.add(channel, stem, title=title)
     return {"file": str(mp4), "thumbnail": str(thumb), "title": title, "description": desc[:4900], "duration": total,
             "tags": ["christmas music", "relaxing christmas music", "christmas ambience", "cozy christmas", "christmas piano",
                      "instrumental christmas music", "fireplace", "christmas fireplace", "winter ambience",
-                     "sleep music", "christmas carols instrumental", sc.name.lower()],
+                     "sleep music", "christmas carols instrumental", sc.name.lower()]
+                    + (["christmas jazz", "relaxing jazz"] if inst == "Christmas Jazz" else []),
             "category_id": "10", "made_for_kids": False}
