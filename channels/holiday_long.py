@@ -245,6 +245,12 @@ def render_audio(arr, rng, lead_name, transpose, feel, inst_as_lead=False):
         for m in tones[:3]:
             mix.note(audio.strings, m, t0, t1 - t0, 0.05)
         mix.note(audio.cello, root, t0, (t1 - t0) * 0.9, 0.22)
+        if lead_name == "jazz_piano":
+            # jazz colour: 7th-chord comping on the electric piano instead of the harp arpeggio
+            sev = tones[0] + (10 if name.rstrip("7").endswith("m") or "7" in name else 11)
+            for m in (tones[1], tones[2], sev):
+                mix.note(lead, m, t0 + arr.spb * 0.5, (t1 - t0) * 0.8, 0.06)
+            continue
         # light arpeggio on each beat for movement
         for k in range(int(d)):
             m = tones[k % len(tones)] + 12
@@ -255,6 +261,9 @@ def render_audio(arr, rng, lead_name, transpose, feel, inst_as_lead=False):
         tb = arr.t(k)
         if feel == "bells":
             mix.add(audio.sleigh_bells(0.22, rng), tb, 0.12 if k % 2 else 0.17)
+        elif lead_name == "jazz_piano":
+            if (k % 2 == 1) if arr.meter == 4 else (k % arr.meter != 0):   # soft brushes off the downbeat
+                mix.add(audio.brush(rng), tb, 0.05)
         elif k % arr.meter == 0:
             mix.add(audio.bell(audio.hz(84 + transpose), 0.4), tb, 0.018)
     # final chord bloom
