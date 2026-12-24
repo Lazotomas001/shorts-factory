@@ -407,6 +407,16 @@
    "key": "count-fish-5",
    "at": "2026-12-23T12:39:17+00:00",
    "title": "Let's Count 5 Fish! \ud83d\udc1f Counting for Toddlers"
+  },
+  {
+   "key": "copyme-stretch-wiggle-spin-squish-boingy",
+   "at": "2026-12-24T12:38:54+00:00",
+   "title": "Copy Me! \ud83e\udd2a Tuko & Zuzu Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "jungle-frog-lion-tiger-hippo",
+   "at": "2026-12-24T12:39:32+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83d\udc38 Animal Sounds for Kids | Frog, Lion, Tiger, Hippo"
   }
  ],
  "holiday": [
@@ -630,6 +640,11 @@
    "key": "cozy-cabin-12min-1",
    "at": "2026-12-23T12:40:08+00:00",
    "title": "Quiet Christmas Cabin by the Lake \u2744 Christmas Piano & Crackling Fire & Snowfall | 13 Minutes"
+  },
+  {
+   "key": "cozy-fireplace-12min-1",
+   "at": "2026-12-24T12:40:38+00:00",
+   "title": "Peaceful Christmas by the Fireplace \u2744 Christmas Piano & Crackling Fireplace | 13 Minutes"
   }
  ],
  "kids:share": [
@@ -702,6 +717,10 @@
   {
    "key": "jungle-hippo-elephant-lion-frog",
    "at": "2026-12-22T12:39:01+00:00"
+  },
+  {
+   "key": "jungle-frog-lion-tiger-hippo",
+   "at": "2026-12-24T12:39:32+00:00"
   }
  ]
 }
