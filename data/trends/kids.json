@@ -1,108 +1,97 @@
 {
  "channel": "kids",
- "generated": "2026-12-24T13:03:53+00:00",
- "videos_analysed": 45,
+ "generated": "2026-12-25T13:02:49+00:00",
+ "videos_analysed": 39,
  "weights": {
   "format": {
-   "jungle": 3.814,
-   "copyme": 2.497,
-   "sharing": 2.914,
+   "jungle": 3.944,
+   "copyme": 1.871,
+   "sharing": 3.538,
    "counting": 4.0,
-   "colors": 3.84,
-   "shadow": 1.0
+   "colors": 3.542,
+   "shadow": 1.164
   }
  },
  "gaps": [
   {
    "theme": "shapes",
-   "share": 0.115,
+   "share": 0.11,
    "examples": [
     "Toddler Learning Video | Shapes, Colors & Numbers | Sing Along with Lucas",
     "Learn Colors, Numbers and Shapes with Surprise Foam Eggs | Preschool Toddler Learning Vide",
     "Learn Colors in Escape Rooms | Learn Shapes | Nursery Rhymes & Kids Songs | BabyBus"
+   ]
+  },
+  {
+   "theme": "alphabet / phonics",
+   "share": 0.028,
+   "examples": [
+    "Learn Colors and ABC with Surprise Foam Crayons | Preschool Toddler Learning Video"
    ]
   }
  ],
  "title_words": [
   "kids",
   "learn",
-  "colors",
-  "animals",
   "animal",
-  "songs",
-  "sounds",
-  "cute",
+  "animals",
   "farm",
-  "learning",
-  "toddlers",
-  "funny",
+  "sounds",
+  "colors",
   "wild",
-  "numbers",
-  "count",
-  "counting",
+  "learning",
+  "cute",
+  "toddlers",
   "song",
-  "baby",
-  "cartoon",
-  "rhymes",
-  "nursery",
-  "shapes",
-  "sound",
+  "songs",
+  "counting",
+  "numbers",
   "toddler",
-  "fun",
-  "big",
+  "count",
+  "sound",
+  "nursery",
+  "rhymes",
+  "shapes",
   "surprise",
+  "funny",
+  "cartoon",
+  "fun",
   "preschool",
   "educational",
-  "pizza"
+  "labrador",
+  "sheriff",
+  "eggs"
  ],
  "top": [
   {
+   "title": "I Want It! | Bananas, Apples & Strawberries Counting Song | Kids Funny Songs",
+   "channel": "Kids Funny Songs",
+   "views_per_day": 3333333,
+   "url": "https://www.youtube.com/watch?v=S0BEfGAknkE"
+  },
+  {
    "title": "Toddler Learning Video with Ms Rachel - Educational Videos for Toddlers - Farm Animals & Colors",
    "channel": "Ms Rachel - Toddler Learning Videos",
-   "views_per_day": 1566667,
+   "views_per_day": 1428571,
    "url": "https://www.youtube.com/watch?v=OUkVaHNzNwY"
-  },
-  {
-   "title": "Restaurant at Home | Funny Pizza and Ice Cream Song | Kids Funny Songs",
-   "channel": "Kids Funny Songs",
-   "views_per_day": 1461538,
-   "url": "https://www.youtube.com/watch?v=BaR5nGkGFzM"
-  },
-  {
-   "title": "funny big baby 😲🥳😱 #cartoon #kids #cute",
-   "channel": "Father-daughter show",
-   "views_per_day": 475000,
-   "url": "https://www.youtube.com/shorts/j8hwxsAMLC0"
-  },
-  {
-   "title": "funny big baby 😜🍭🥳 #cartoon #kids #cute",
-   "channel": "Father-daughter show",
-   "views_per_day": 436000,
-   "url": "https://www.youtube.com/shorts/02YklVBi6AY"
   },
   {
    "title": "Board Game Battle 1 | Fun Story for Preschoolers | Police Cartoon for Kids | Sheriff Labrador",
    "channel": "Sheriff Labrador - Kids Cartoon",
-   "views_per_day": 316667,
+   "views_per_day": 342857,
    "url": "https://www.youtube.com/watch?v=TY6CD0o3xN0"
   },
   {
    "title": "Learn animal sounds for kids Cute Animal sounds Learn Wild and Farm animals 🐈 🐕 🐄 🐮",
    "channel": "Yay Kids Tv",
-   "views_per_day": 299000,
+   "views_per_day": 292500,
    "url": "https://www.youtube.com/watch?v=g71NQP1vegg"
   },
   {
-   "title": "Sick Song | SOS! Baby Monkey Needs Hospital | RooRoo Monkey Kids Songs",
-   "channel": "RooRoo Monkey Songs",
-   "views_per_day": 266667,
-   "url": "https://www.youtube.com/watch?v=Wsi6vagjc2Y"
-  },
-  {
-   "title": "Jinga Lala Hu Hu 😂 Funny Dancing Kids Rhymes | Hindi Nursery Rhymes | Baby Dance Cartoon Song",
-   "channel": "Anaya Rhymes",
-   "views_per_day": 233333,
-   "url": "https://www.youtube.com/watch?v=giZCri5nUiI"
+   "title": "\"Save My Tooth, Please\" +More | Eli Kids Songs & Nursery Rhymes Compilations",
+   "channel": "Eli Kids - Cartoons & Songs",
+   "views_per_day": 165167,
+   "url": "https://www.youtube.com/watch?v=fzENqdqesCw"
   },
   {
    "title": "Stuck in the Mud | Counting Numbers | Nursery Rhymes & Kids Songs | Tinytots",
@@ -113,31 +102,13 @@
   {
    "title": "Learn Colors in Escape Rooms | Learn Shapes | Nursery Rhymes & Kids Songs | BabyBus",
    "channel": "BabyBus - Preschool Songs & Learning Cartoons",
-   "views_per_day": 135714,
+   "views_per_day": 142857,
    "url": "https://www.youtube.com/watch?v=0kvmN4l5g7Y"
   },
   {
-   "title": "[NEW✨] Learn Colors with Colorful Pizza🍕｜Colors for Kids | Colors | Hogi Pinkfong",
-   "channel": "Hogi! Pinkfong - Learn & Play",
-   "views_per_day": 119048,
-   "url": "https://www.youtube.com/watch?v=ECRRzk1cCRU"
-  },
-  {
-   "title": "Boing Boing | Jungle Beat | Munki and Trunk's Wildest Moments | Cartoons For Kids",
-   "channel": "Jungle Beat",
-   "views_per_day": 108333,
-   "url": "https://www.youtube.com/watch?v=sjD3KVZMiHQ"
-  },
-  {
-   "title": "Real Animal Sounds in Nature | 4K Wildlife Audio🐕🐈‍⬛🐄25 Wild and Farm Animals and Their Real Sounds",
-   "channel": "Real Animals Zoo Sounds",
-   "views_per_day": 103000,
-   "url": "https://www.youtube.com/watch?v=7PgKI7471HE"
-  },
-  {
-   "title": "12 Days of Christmas | Toys and Gifts song for kids! 🎁 🧸 | Count to Twelve | Noodle & Pals",
+   "title": "12 Days of Christmas | Toys and Gifts song for kids! 🎁 🧸  | Count to Twelve | Noodle & Pals",
    "channel": "Noodle & Pals",
-   "views_per_day": 90476,
+   "views_per_day": 95238,
    "url": "https://www.youtube.com/watch?v=dsbalSkvOVk"
   },
   {
@@ -147,16 +118,28 @@
    "url": "https://www.youtube.com/watch?v=86tXM6hcaSI"
   },
   {
-   "title": "🛒 Count 1 to 10 at the Supermarket! 🔢 #numbers",
-   "channel": "Bebefinn - Nursery Rhymes & Kids Songs",
-   "views_per_day": 77250,
-   "url": "https://www.youtube.com/shorts/bJGW-aib1c8"
+   "title": "Learn Colors and ABC with Surprise Foam Crayons | Preschool Toddler Learning Video",
+   "channel": "Fun Playhouse Kids",
+   "views_per_day": 82143,
+   "url": "https://www.youtube.com/watch?v=Z3lhggUzDyQ"
   },
   {
-   "title": "Learn Animal Sounds for Kids Cute Animal Sound Learn Wild and Farm Animals 🐧🐱 Animal sound for kids",
+   "title": "Learn Animal Sounds for Kids Cute Animal Sound Learn Wild and Farm Animals 🐧🐱  Animal sound for kids",
    "channel": "MooMelloKids",
-   "views_per_day": 77200,
+   "views_per_day": 68667,
    "url": "https://www.youtube.com/watch?v=seUr1iGCSTo"
+  },
+  {
+   "title": "Learn animal sounds for kids Cute Animal sounds Learn Wild and Farm animals 🦁 🐦 🦜 🦚 🐕 🛷",
+   "channel": "Yay Kids Tv",
+   "views_per_day": 66786,
+   "url": "https://www.youtube.com/watch?v=RGYmVYkQyx0"
+  },
+  {
+   "title": "Animal sound for kids 🦒🐧🐱 Cute Animal Sound Learn Wild and Farm Animals",
+   "channel": "MooMelloKids",
+   "views_per_day": 62333,
+   "url": "https://www.youtube.com/watch?v=mG5EC8lhZMM"
   },
   {
    "title": "Learn Colors, Numbers and Shapes with Surprise Foam Eggs | Preschool Toddler Learning Video",
@@ -165,16 +148,40 @@
    "url": "https://www.youtube.com/watch?v=hkQFns86luE"
   },
   {
+   "title": "The Missing Floor | Good Manners for Kids | Detective Cartoon | Sheriff Labrador",
+   "channel": "Sheriff Labrador - Kids Cartoon",
+   "views_per_day": 60714,
+   "url": "https://www.youtube.com/watch?v=FU9wALdMnwE"
+  },
+  {
+   "title": "Learn animal sounds for kids Cute Animal sounds Learn Wild and Farm animals 🦁 🐅 🐘 🐈",
+   "channel": "Yay Kids Tv",
+   "views_per_day": 58625,
+   "url": "https://www.youtube.com/watch?v=VG1muDmRVvM"
+  },
+  {
+   "title": "Real Animal Sounds in Nature | 4K Wildlife Audio🐕🐈‍⬛🐄25 Wild and Farm Animals and Their Real Sounds",
+   "channel": "Real Animals Zoo Sounds",
+   "views_per_day": 58000,
+   "url": "https://www.youtube.com/watch?v=7PgKI7471HE"
+  },
+  {
    "title": "Toddler Learning Video | Shapes, Colors & Numbers | Sing Along with Lucas",
    "channel": "Toddler Learning Videos For Kids - Lucas & Friends",
-   "views_per_day": 57727,
+   "views_per_day": 55833,
    "url": "https://www.youtube.com/watch?v=y4ngeFqv_pQ"
   },
   {
    "title": "What Does the Animal Say? | Animal Sounds at the Zoo | Kids Funny Songs",
    "channel": "Kids Funny Songs",
-   "views_per_day": 50667,
+   "views_per_day": 53500,
    "url": "https://www.youtube.com/watch?v=FZpZ0c8aVvc"
+  },
+  {
+   "title": "Wrong Steps on the Rainbow Staircase! Fix & Count 10 to 1,000",
+   "channel": "NumNum Learning Toys",
+   "views_per_day": 38357,
+   "url": "https://www.youtube.com/watch?v=w_N29HN6jq8"
   }
  ]
 }
