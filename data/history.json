@@ -427,6 +427,16 @@
    "key": "copyme-wiggle-stretch-big-jump-rocket",
    "at": "2026-12-25T12:39:39+00:00",
    "title": "Copy Me! \ud83d\ude80 Zuzu & Bubbo Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "jungle-hippo-tiger-frog-lion",
+   "at": "2026-12-26T12:39:24+00:00",
+   "title": "Who's Hiding in the Jungle? \ud83e\udd9b Animal Sounds for Kids | Hippo, Tiger, Frog, Lion"
+  },
+  {
+   "key": "share-sheep-duck-bunny-pig",
+   "at": "2026-12-26T12:40:17+00:00",
+   "title": "Bubbo Shares Snacks with Farm Animals \ud83d\udc11 | Learn Animals & Food for Toddlers"
   }
  ],
  "holiday": [
@@ -660,6 +670,11 @@
    "key": "cozy-village-12min-1",
    "at": "2026-12-25T12:40:21+00:00",
    "title": "Relaxing Snowy Christmas Village Night \u2744 Christmas Piano & Gentle Winter Wind | 13 Minutes"
+  },
+  {
+   "key": "cozy-cabin-12min-1",
+   "at": "2026-12-26T12:41:04+00:00",
+   "title": "Gentle Christmas Cabin by the Lake \u2744 Christmas Piano & Crackling Fire & Snowfall | 12 Minutes"
   }
  ],
  "kids:share": [
@@ -702,6 +717,10 @@
   {
    "key": "share-chick-duck-cow-cat",
    "at": "2026-12-25T12:39:13+00:00"
+  },
+  {
+   "key": "share-sheep-duck-bunny-pig",
+   "at": "2026-12-26T12:40:17+00:00"
   }
  ],
  "kids:jungle": [
@@ -740,6 +759,10 @@
   {
    "key": "jungle-frog-lion-tiger-hippo",
    "at": "2026-12-24T12:39:32+00:00"
+  },
+  {
+   "key": "jungle-hippo-tiger-frog-lion",
+   "at": "2026-12-26T12:39:24+00:00"
   }
  ]
 }
