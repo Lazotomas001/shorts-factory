@@ -1,32 +1,41 @@
 {
  "channel": "kids",
- "generated": "2026-12-29T13:02:43+00:00",
- "videos_analysed": 42,
+ "generated": "2026-12-30T13:00:22+00:00",
+ "videos_analysed": 38,
  "weights": {
   "format": {
-   "jungle": 4.0,
-   "copyme": 2.347,
-   "sharing": 3.101,
-   "counting": 3.624,
-   "colors": 3.357,
-   "shadow": 1.337
+   "jungle": 3.768,
+   "copyme": 1.759,
+   "sharing": 3.155,
+   "counting": 3.771,
+   "colors": 4.0,
+   "shadow": 1.193
   }
  },
  "gaps": [
   {
    "theme": "shapes",
-   "share": 0.076,
+   "share": 0.11,
    "examples": [
     "Toddler Learning Video | Shapes, Colors & Numbers | Sing Along with Lucas",
-    "Learn Colors in Escape Rooms | Learn Shapes | Nursery Rhymes & Kids Songs | BabyBus",
-    "Learn Colors & Shapes with Surprise Lollipops! 🍭 Fun Preschool Learning Video for Toddlers"
+    "Learn Numbers 1–10 & Shapes for Kids | Fun Counting Adventure!",
+    "Learn Colors in Escape Rooms | Learn Shapes | Nursery Rhymes & Kids Songs | BabyBus"
    ]
   },
   {
    "theme": "vehicles",
-   "share": 0.026,
+   "share": 0.055,
    "examples": [
+    "Bingo Song | Five Little Cars And Counting Fun | Nursery Rhymes & Kids Songs - Baby Car So",
     "Let's Explore Street Vehicles! | Wheels on the Vehicles | Kids Songs"
+   ]
+  },
+  {
+   "theme": "dinosaurs",
+   "share": 0.05,
+   "examples": [
+    "Discover Dinosaur Names & Numbers for Kids | Count from 1 to 10!",
+    "[🎅NEW] Learn Colors with Christmas Dinosaur🦖 | Colors for Kids | Hogi Hogi | Hogi Pinkfong"
    ]
   }
  ],
@@ -34,81 +43,69 @@
   "kids",
   "learn",
   "songs",
-  "animal",
-  "sounds",
   "colors",
-  "farm",
-  "animals",
-  "rhymes",
   "song",
+  "animal",
+  "animals",
+  "sounds",
+  "farm",
   "nursery",
-  "wild",
-  "counting",
-  "numbers",
-  "learning",
-  "funny",
-  "cute",
+  "rhymes",
   "toddlers",
+  "cute",
+  "wild",
+  "learning",
+  "numbers",
   "fun",
+  "counting",
   "count",
-  "babybus",
-  "toddler",
   "shapes",
-  "sound",
-  "zoo",
-  "preschool",
-  "christmas",
-  "educational",
   "cartoon",
-  "surprise"
+  "christmas",
+  "toddler",
+  "funny",
+  "preschool",
+  "labrador",
+  "sheriff",
+  "educational",
+  "more",
+  "hogi"
  ],
  "top": [
   {
-   "title": "I Want It! | Bananas, Apples & Strawberries Counting Song | Kids Funny Songs",
-   "channel": "Kids Funny Songs",
-   "views_per_day": 3035714,
-   "url": "https://www.youtube.com/watch?v=S0BEfGAknkE"
-  },
-  {
    "title": "Restaurant at Home | Funny Pizza and Ice Cream Song | Kids Funny Songs",
    "channel": "Kids Funny Songs",
-   "views_per_day": 2000000,
+   "views_per_day": 2071429,
    "url": "https://www.youtube.com/watch?v=BaR5nGkGFzM"
   },
   {
    "title": "Toddler Learning Video with Ms Rachel - Educational Videos for Toddlers - Farm Animals & Colors",
    "channel": "Ms Rachel - Toddler Learning Videos",
-   "views_per_day": 1181818,
+   "views_per_day": 1166667,
    "url": "https://www.youtube.com/watch?v=OUkVaHNzNwY"
   },
   {
-   "title": "Dudi Dudi Dam Dam Eena Meena Rhymes",
-   "channel": "Eena Meena Rhymes",
-   "views_per_day": 800000,
-   "url": "https://www.youtube.com/watch?v=pAosYmHH_wM"
-  },
-  {
-   "title": "🔴LIVE | Ten on the Beach 🔟 | Counting Numbers 1 to 10 | Learn Numbers | Kids Funny Songs | BabyBus",
-   "channel": "BabyBus - Preschool Songs & Learning Cartoons",
-   "views_per_day": 350000,
-   "url": "https://www.youtube.com/watch?v=OG7fbJykMwM"
+   "title": "All My Little Ducklings | Lalafun Nursery Rhymes & Kids Songs",
+   "channel": "Lalafun - Nursery Rhymes",
+   "views_per_day": 292308,
+   "url": "https://www.youtube.com/watch?v=39ysJ7rSS84"
   },
   {
    "title": "Board Game Battle 1 | Fun Story for Preschoolers | Police Cartoon for Kids | Sheriff Labrador",
    "channel": "Sheriff Labrador - Kids Cartoon",
-   "views_per_day": 300000,
+   "views_per_day": 291667,
    "url": "https://www.youtube.com/watch?v=TY6CD0o3xN0"
   },
   {
    "title": "\"Save My Tooth, Please\" +More | Eli Kids Songs & Nursery Rhymes Compilations",
    "channel": "Eli Kids - Cartoons & Songs",
-   "views_per_day": 260000,
+   "views_per_day": 245455,
    "url": "https://www.youtube.com/watch?v=fzENqdqesCw"
   },
   {
    "title": "Learn animal sounds for kids Cute Animal sounds Learn Wild and Farm animals 🐈 🐕 🐄 🐮",
    "channel": "Yay Kids Tv",
-   "views_per_day": 233333,
+   "views_per_day": 214286,
    "url": "https://www.youtube.com/watch?v=g71NQP1vegg"
   },
   {
@@ -124,22 +121,22 @@
    "url": "https://www.youtube.com/watch?v=wmfw6azlE4k"
   },
   {
-   "title": "Kids Learn to Make the Right Decisions | Good Habits | Nursery Rhymes & Kids Songs | BabyBus",
-   "channel": "BabyBus - Preschool Songs & Learning Cartoons",
-   "views_per_day": 123333,
-   "url": "https://www.youtube.com/watch?v=61HHtaeo_MQ"
+   "title": "Dangerous Puddles | Outdoor Safety Rules | Kids Cartoon | Sheriff Labrador",
+   "channel": "Sheriff Labrador - Kids Cartoon",
+   "views_per_day": 137800,
+   "url": "https://www.youtube.com/watch?v=n-cyM9rh-WQ"
+  },
+  {
+   "title": "Learn Animal sound for kids 🦒🐧🐱 Cute Animal Sound Learn Wild and Farm Animals",
+   "channel": "PKS Kids",
+   "views_per_day": 124667,
+   "url": "https://www.youtube.com/watch?v=Nq7ik9WLyaY"
   },
   {
    "title": "Let's Explore Street Vehicles! | Wheels on the Vehicles | Kids Songs",
    "channel": "Superstar Rangers - Nursery Rhymes & Kids Songs",
-   "views_per_day": 110750,
+   "views_per_day": 109333,
    "url": "https://www.youtube.com/watch?v=JlNtHx617GA"
-  },
-  {
-   "title": "Stuck in the Mud | Counting Numbers | Nursery Rhymes & Kids Songs | Tinytots",
-   "channel": "Tinytots - Nursery Rhymes",
-   "views_per_day": 109524,
-   "url": "https://www.youtube.com/watch?v=KvE_YmzLMck"
   },
   {
    "title": "12 Days of Christmas | Toys and Gifts song for kids! 🎁 🧸  | Count to Twelve | Noodle & Pals",
@@ -148,40 +145,52 @@
    "url": "https://www.youtube.com/watch?v=dsbalSkvOVk"
   },
   {
-   "title": "Learn Animal Sounds for Kids Cute Animal Sound Learn Wild and Farm Animals 🐧🐱  Animal sound for kids",
-   "channel": "MooMelloKids",
-   "views_per_day": 104000,
-   "url": "https://www.youtube.com/watch?v=wreeSVxNADM"
-  },
-  {
-   "title": "Learning Colors with Healthy Snacks! 🍎🍌 CoComelon | Nursery Rhymes & Kids Songs",
-   "channel": "Cocomelon - Healthy Habits and Routines",
-   "views_per_day": 100000,
-   "url": "https://www.youtube.com/watch?v=hZxC4aI1JF0"
-  },
-  {
-   "title": "🌈Learn Colors with Surprise Eggs | 15 Min | Colors for Kids | Kids Song | Hogi Pinkfong",
-   "channel": "Hogi! Pinkfong - Learn & Play",
-   "views_per_day": 95238,
-   "url": "https://www.youtube.com/watch?v=86tXM6hcaSI"
-  },
-  {
    "title": "Learn animal sounds for kids Cute Animal sounds Learn Wild and Farm animals 🦁 🐦 🦜 🦚 🐶",
    "channel": "Yay Kids Tv",
    "views_per_day": 75000,
    "url": "https://www.youtube.com/watch?v=tmEFRDWmNS8"
   },
   {
-   "title": "What Does the Animal Say? | Animal Sounds at the Zoo | Kids Funny Songs",
-   "channel": "Kids Funny Songs",
-   "views_per_day": 60500,
-   "url": "https://www.youtube.com/watch?v=FZpZ0c8aVvc"
+   "title": "Learn Animal Sounds for Kids 🦁🐘🐮 | Wild & Farm Animals Sounds | Cute Animals for Toddlers",
+   "channel": "PKS Kids",
+   "views_per_day": 72000,
+   "url": "https://www.youtube.com/watch?v=IStKGQScIa0"
+  },
+  {
+   "title": "🌈Learn Colors with Surprise Eggs | 15 Min | Colors for Kids | Kids Song | Hogi Pinkfong",
+   "channel": "Hogi! Pinkfong - Learn & Play",
+   "views_per_day": 71429,
+   "url": "https://www.youtube.com/watch?v=86tXM6hcaSI"
+  },
+  {
+   "title": "[🎅NEW] Learn Colors with Christmas Dinosaur🦖 | Colors for Kids | Hogi Hogi | Hogi Pinkfong",
+   "channel": "Hogi! Pinkfong - Learn & Play",
+   "views_per_day": 66667,
+   "url": "https://www.youtube.com/watch?v=zLHwRRhF6Yk"
   },
   {
    "title": "Toddler Learning Video | Shapes, Colors & Numbers | Sing Along with Lucas",
    "channel": "Toddler Learning Videos For Kids - Lucas & Friends",
-   "views_per_day": 56071,
+   "views_per_day": 57786,
    "url": "https://www.youtube.com/watch?v=y4ngeFqv_pQ"
+  },
+  {
+   "title": "Wrong Steps on the Rainbow Staircase! Fix & Count 10 to 1,000",
+   "channel": "NumNum Learning Toys",
+   "views_per_day": 46286,
+   "url": "https://www.youtube.com/watch?v=w_N29HN6jq8"
+  },
+  {
+   "title": "Learn Colors & Shapes with Surprise Lollipops! 🍭 Fun Preschool Learning Video for Toddlers",
+   "channel": "Shinee - Educational Videos for Kids",
+   "views_per_day": 37048,
+   "url": "https://www.youtube.com/watch?v=JYQANgsVopM"
+  },
+  {
+   "title": "Hello, Animal Friends! | Learn Animal Sounds Song + More Nursery Rhymes & Kids Songs | LiaChaCha",
+   "channel": "LiaChaCha - Nursery Rhymes & Baby Songs",
+   "views_per_day": 26000,
+   "url": "https://www.youtube.com/watch?v=bban-BeupHU"
   }
  ]
 }
