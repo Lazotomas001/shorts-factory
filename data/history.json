@@ -83,6 +83,10 @@
   {
    "key": "count-car",
    "at": "2026-12-28T12:39:02+00:00"
+  },
+  {
+   "key": "count-heart",
+   "at": "2027-01-01T12:38:48+00:00"
   }
  ],
  "kids": [
@@ -495,6 +499,16 @@
    "key": "copyme-big-jump-wiggle-squish-dizzy",
    "at": "2026-12-31T12:40:15+00:00",
    "title": "Copy Me! \ud83d\ude35 Zuzu & Pip Silly Copy Game | Funny Cartoon for Kids"
+  },
+  {
+   "key": "count-heart-8",
+   "at": "2027-01-01T12:38:48+00:00",
+   "title": "Let's Count 8 Hearts! \ud83d\udc96 Counting for Toddlers"
+  },
+  {
+   "key": "colors-flower:red-ball:purple-heart:blue-star:green",
+   "at": "2027-01-01T12:39:13+00:00",
+   "title": "Learn Colors with Zuzu! \ud83c\udf08 Red Purple Blue Green | Toddler Learning"
   }
  ],
  "holiday": [
